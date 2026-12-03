@@ -1,0 +1,2532 @@
+[
+  {
+    "id": "03e971d208d911ebbd9cac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "2afb9d4daee05249",
+      "597c39ba13f2416a",
+      "70a5672e44e05867",
+      "bb9c1e8394a9dbeb"
+    ]
+  },
+  {
+    "id": "d2911abd08ca11ebbd92ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "36aac06c27a65a68",
+      "67281edb48056d13",
+      "9f82a01b16aa3317",
+      "f57be309fd2c5ce6"
+    ]
+  },
+  {
+    "id": "53b6377e0bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "b4b82cef80fa50f1",
+      "b64b4227a9af49f3"
+    ]
+  },
+  {
+    "id": "7fa3f5ae086d11ebbd62ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "4471367a91755683",
+      "f33085a2e05b729c"
+    ]
+  },
+  {
+    "id": "42e3df6e089611ebbd76ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "502aba5ff81d702e",
+      "590b2ba8653be14e",
+      "799659589baaa619",
+      "826697b192c1d5e2"
+    ]
+  },
+  {
+    "id": "2db20a2808b211ebbd85ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "0acd2666e4aae074",
+      "18d8ea7444a6c3a2",
+      "4af7d6ba26d33f3c",
+      "7789dbc48041548d"
+    ]
+  },
+  {
+    "id": "00be0ca20bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "a06677ee67a0316a",
+      "e4477cbb448e1cfd"
+    ]
+  },
+  {
+    "id": "f3e74f960bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "96fea8a1e1111fdd",
+      "e60a3951b2a54187"
+    ]
+  },
+  {
+    "id": "3ede5a740bda11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "7e81592fe10423f8",
+      "a6b48b6295b089f9"
+    ]
+  },
+  {
+    "id": "258867240bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "8320d054b9dc1620",
+      "b1abee22f7e80bb0"
+    ]
+  },
+  {
+    "id": "e50263540bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "1308f1f9b6267865",
+      "cb6576fbf1759d52"
+    ]
+  },
+  {
+    "id": "cca291da08c511ebbd8fac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "331ad43907bd97a0",
+      "58b7993e09a5c01e",
+      "a583fbb41c4ee0db",
+      "e122f97b1fbd01b3"
+    ]
+  },
+  {
+    "id": "a65fd4c9094811ebbdaeac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "255cd7930b796aae",
+      "a17fb8522ace5e95"
+    ]
+  },
+  {
+    "id": "a5bd56fc0bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "35a076a8bd6b2e6a",
+      "a8be63d9d3d33d55"
+    ]
+  },
+  {
+    "id": "cc2516f80bd911eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "31d2d4c202135062",
+      "69223995f587c56a"
+    ]
+  },
+  {
+    "id": "5954fce4086711ebbd5eac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "443b59db86d0f711",
+      "4cf2a43eb11fe724",
+      "ab9942376f13641a",
+      "f688d13b02122ac6"
+    ]
+  },
+  {
+    "id": "54eb9ff0097511ebbdb0ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "250916c2ea9fce43",
+      "49a3411fdb5cd224"
+    ]
+  },
+  {
+    "id": "173d2e8a08a311ebbd7bac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "43cdfe365621c676",
+      "501c9e95f2dddfd4",
+      "a21841f323d6b401",
+      "d307c5cba6140afa"
+    ]
+  },
+  {
+    "id": "7d03750a086a11ebbd5fac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "2ea71a8660ef403a",
+      "5afcc0ea3f01e0d5",
+      "6096e813ea94470f",
+      "6e46d9ff3fb545d3"
+    ]
+  },
+  {
+    "id": "e2e9a9560bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "9d3f05010006bcf6",
+      "de7f6c617b8a599c"
+    ]
+  },
+  {
+    "id": "f16f2e820baf11ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "9a4fba1a86f74d95",
+      "e4ae60110f63dc34"
+    ]
+  },
+  {
+    "id": "410e0f5e0bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "078676c476d59e11",
+      "3278a367f7f691a0"
+    ]
+  },
+  {
+    "id": "09e3f8ac0bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "a3b16c12f2115aef",
+      "e7eeb77ce442c48f"
+    ]
+  },
+  {
+    "id": "4ae0cbfa0bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "b3b809267cf1427b",
+      "e65dd27f22c3fa6d"
+    ]
+  },
+  {
+    "id": "1cfbe61008d311ebbd96ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "189472de64e91cc8",
+      "230f4876d60cfd65",
+      "a58ee558ae2d0251",
+      "cac8e75c95b1e2c6"
+    ]
+  },
+  {
+    "id": "d1c2ad6a0bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "1546abe75a6f24bf",
+      "99bac714e29cb45e"
+    ]
+  },
+  {
+    "id": "0a2d55960bda11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "0d4b791ad6414751",
+      "cfb6d8621d32eb1e"
+    ]
+  },
+  {
+    "id": "4bf6888008ab11ebbd82ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "3784aa94e90a4414",
+      "764f317d54e37e76",
+      "9ab970993fcc42f8",
+      "cebb843526e3f2f6"
+    ]
+  },
+  {
+    "id": "406545da0bb011ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "68d10584af844af1",
+      "79d912d7324cdb08"
+    ]
+  },
+  {
+    "id": "5c0ee543084b11ebbd56ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "525c276500583af2",
+      "fc998b117df74677"
+    ]
+  },
+  {
+    "id": "1ccc20e00bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "df0d8743f09f7370",
+      "edb78daad73f6038"
+    ]
+  },
+  {
+    "id": "2ab9645a0bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "882a5891111dc9b7",
+      "b86dd68a05abdbd4"
+    ]
+  },
+  {
+    "id": "9edaecfe087d11ebbd6bac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "3b9d85c55572c815",
+      "75add93f8a6c177b",
+      "cb04f8a63f5775e9",
+      "f5c13dec4630c49b"
+    ]
+  },
+  {
+    "id": "6f30b4160bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "fcde3294f0a98d52",
+      "ffd3344ecb8d271d"
+    ]
+  },
+  {
+    "id": "922bdbf0093611ebbdaeac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "650e1a60c2326101",
+      "c19f5172b40fbff3"
+    ]
+  },
+  {
+    "id": "c7134f820bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "67fb85ffbf96a467",
+      "ccdde0cd940e98e9"
+    ]
+  },
+  {
+    "id": "4f8b05620bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "02312e0efa972622",
+      "9522b4ba785f39f5"
+    ]
+  },
+  {
+    "id": "2dbba7ac0bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "4ede8ac8d48a4da7",
+      "8b7a25cc40c67f50"
+    ]
+  },
+  {
+    "id": "d922570808dc11ebbd9dac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "3859e4db1062b081",
+      "9bacde3ab8c39cce"
+    ]
+  },
+  {
+    "id": "c51085b60baf11ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "0937e3726382856f",
+      "64e5254ee9074a52"
+    ]
+  },
+  {
+    "id": "9d3c3b060bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "a18ce4029ae5e7e6",
+      "e11fcb74e4794c05"
+    ]
+  },
+  {
+    "id": "b9fe088e084d11ebbd56ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "75e7c73949e591e2",
+      "7c87ffc3aab14897"
+    ]
+  },
+  {
+    "id": "f75d22fa095d11ebbdafac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "73a3e1466c125899",
+      "90873e167c53facb"
+    ]
+  },
+  {
+    "id": "6296b85e0bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "46f2c5f3fbdd541c",
+      "e5f67e2aa8b6086f"
+    ]
+  },
+  {
+    "id": "8ee8432c0bda11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "23d4a743c2bfd6c5",
+      "37fd1d94496c443b"
+    ]
+  },
+  {
+    "id": "8981e1ce0bb011ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "75b5d8217b4eea95",
+      "8e423024c08268df"
+    ]
+  },
+  {
+    "id": "38f7f4d20bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "2588f9d76332f5fc",
+      "9ff6d42d9c67c62b"
+    ]
+  },
+  {
+    "id": "2d83ae120bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "1ff34f262e380839",
+      "cdf4d8d4d2cea313"
+    ]
+  },
+  {
+    "id": "a2745ec4085d11ebbd5cac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "261f441bf9d8ab20",
+      "4934716ca3dd230e",
+      "4a1364c540a4b284",
+      "4b93cf39f3304827"
+    ]
+  },
+  {
+    "id": "a5e486bc0bda11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "b26a4d3885b786c3",
+      "d5e413bc282b909c"
+    ]
+  },
+  {
+    "id": "66e3aeee0bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "50c292bd1fca81cb",
+      "dd2c312548571835"
+    ]
+  },
+  {
+    "id": "48137038087a11ebbd67ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "b7eaa8b766361474",
+      "ce2ff1703841c025"
+    ]
+  },
+  {
+    "id": "af356f7a0bd911eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "1b84123f493914e1",
+      "d5232dfe4a127315"
+    ]
+  },
+  {
+    "id": "23bada5a08a711ebbd7fac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "076c161ba5d9c22f",
+      "21de86ea3b570e22",
+      "9cf742eecd3805fe",
+      "a4a561ee5300828b"
+    ]
+  },
+  {
+    "id": "2bb77e9d088511ebbd6dac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "259364921c6ea4c3",
+      "8db89cb1ed2bf799",
+      "928cf24b25d8b1ea",
+      "fb1402817e0f24b7"
+    ]
+  },
+  {
+    "id": "efb1aca00baf11ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "225934bf5151aff2",
+      "929bcfea87077d20"
+    ]
+  },
+  {
+    "id": "48c0c6fa089011ebbd72ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "24878acf182738b7",
+      "25e9599742c0e2cf",
+      "912be8c3aa5c64ff",
+      "9aeb628f9c6e2ebf"
+    ]
+  },
+  {
+    "id": "9231021e0bb011ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "70c8f40020fbe227",
+      "f9a3ba0c4f4ff942"
+    ]
+  },
+  {
+    "id": "6c1b12ac08d811ebbd9bac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "6e0a9aa6fabbcf8e",
+      "7a1f31638ffc9274",
+      "8559c257f7bb8cc3",
+      "92980c382198c901"
+    ]
+  },
+  {
+    "id": "3f4933aa0bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "01b985a57526990c",
+      "e32e772b3226f81f"
+    ]
+  },
+  {
+    "id": "f6a2a90c0bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "4da34ee9118d5861",
+      "e3be70dbcbeb643f"
+    ]
+  },
+  {
+    "id": "03f16b880bb011ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "5b649a4d63d195e8",
+      "f4868e3022ed58e3"
+    ]
+  },
+  {
+    "id": "4aa187080baf11ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "223de0310c714380",
+      "99b6a33487482ab1"
+    ]
+  },
+  {
+    "id": "c73c503a0bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "18659a8a34656d54",
+      "9cbc7d5946594193"
+    ]
+  },
+  {
+    "id": "4fc1ee580bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "319e636a8375801d",
+      "d0ee7712c05a7f52"
+    ]
+  },
+  {
+    "id": "b964efc108fa11ebbdacac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "35f36cf1927749f6",
+      "7bee5e3a22ef9038"
+    ]
+  },
+  {
+    "id": "bc1d1d10095011ebbdaeac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "281ef7dfa9b0581e",
+      "5ca95fdcd41a67ce"
+    ]
+  },
+  {
+    "id": "b430f7b608d611ebbd98ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "1e4d3b1b91037eea",
+      "4e73c444b3ca1283",
+      "b6efbe41811dbd33",
+      "ce7810cf77837d60"
+    ]
+  },
+  {
+    "id": "9ab545800bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "44d237b7dfd8d834",
+      "f3981eb063195941"
+    ]
+  },
+  {
+    "id": "a33c6cf60bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "48ecb971fde3ee8a",
+      "c8b50e7fe237a652"
+    ]
+  },
+  {
+    "id": "aa0bb4660bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "52eb55a2c95a4766",
+      "549ff1f14d472a09"
+    ]
+  },
+  {
+    "id": "f76605940bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "4d5d8afd4364784d",
+      "4db68463d8892db5"
+    ]
+  },
+  {
+    "id": "654fd43c0bb011ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "3d0a8d6e31f5bf30",
+      "adcdb9284582913a"
+    ]
+  },
+  {
+    "id": "1ad3605808cd11ebbd93ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "2212764d3289427e",
+      "325a37606cb8ea9f",
+      "4cfd58fbbf6648d3",
+      "e4076643c3868ead"
+    ]
+  },
+  {
+    "id": "eb2f9b600baf11ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "75192e38416b0502",
+      "86b677f5ef3a5c41"
+    ]
+  },
+  {
+    "id": "50ef9efe087d11ebbd6aac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "687f7af390ebdb0f",
+      "bc944c42c9bcc722",
+      "df6e06426b73e7ec",
+      "e4994dccefff88fa"
+    ]
+  },
+  {
+    "id": "751b77b8087711ebbd67ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "0e7a51417b779a88",
+      "86848ac24a43c3d0",
+      "9fd988af395e89eb",
+      "bb7f6e02e9403e49"
+    ]
+  },
+  {
+    "id": "025e0636088c11ebbd6fac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "100fb20a5ae5c34e",
+      "947d804dee83b81e"
+    ]
+  },
+  {
+    "id": "2c999e7e0bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "b060490a4dc30c12",
+      "e5b5103eafbb1afb"
+    ]
+  },
+  {
+    "id": "c3c8faff088411ebbd6dac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "19e8d267e8dc3473",
+      "4ecde83fffdd8b0c",
+      "9c8e33ff70109752",
+      "b54ab512b40f6914"
+    ]
+  },
+  {
+    "id": "06b2a082093211ebbdaeac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "1556089c00a83ea1",
+      "6538a92eb9da0004"
+    ]
+  },
+  {
+    "id": "18c496060bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "376bd9e869dbef87",
+      "5a7754a7408ad84f"
+    ]
+  },
+  {
+    "id": "065f8bac0bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "8a3bbc0b941248f7",
+      "d5aefd2169ee8765"
+    ]
+  },
+  {
+    "id": "6a53eb53089b11ebbd78ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "1ec3fa74ccaedced",
+      "7bb29e5e6f28d391"
+    ]
+  },
+  {
+    "id": "0822a7200bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "1325b477466b1861",
+      "900c8f3d169b1fa4"
+    ]
+  },
+  {
+    "id": "32e50df00bb011ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "0d87df0ab2a62c84",
+      "fe111fc617354431"
+    ]
+  },
+  {
+    "id": "02a0888a096811ebbdafac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "625b0d507d5054fe",
+      "eca07de6e3b301ca"
+    ]
+  },
+  {
+    "id": "f1f3d447087311ebbd67ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "1215049b69babccc",
+      "d0aa275c81db1d50"
+    ]
+  },
+  {
+    "id": "1bdc6bd9088811ebbd6eac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "420c7025060015e7",
+      "43c4b9e91375a1fe",
+      "5c463d6b5ebf8825",
+      "8c8913900fcc423b"
+    ]
+  },
+  {
+    "id": "9a030344096611ebbdafac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "0e327ae678914c2b",
+      "3c19ae3e4f45423b"
+    ]
+  },
+  {
+    "id": "e0ede2de086111ebbd5dac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "8d946f763a3f0d99",
+      "d86a2cb51390d2dc",
+      "fdc795b001714f1a",
+      "fe9683c39ed708f3"
+    ]
+  },
+  {
+    "id": "3b42eab00bda11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "3235d92bccae8e1b",
+      "c7a40ff8b93b7952"
+    ]
+  },
+  {
+    "id": "bfb17cf60baf11ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "6eba3d39ea994c6e",
+      "d554312e667bc779"
+    ]
+  },
+  {
+    "id": "121ddeae0bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "3d426e8313aa0aac",
+      "b0278e9e2174e694"
+    ]
+  },
+  {
+    "id": "b2a175300bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "5050c7e85f402555",
+      "c6a6fff786ab07fd"
+    ]
+  },
+  {
+    "id": "378395b40bda11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "abb1dd4113ff4bbd",
+      "b0f3f792b5e18028"
+    ]
+  },
+  {
+    "id": "736afe9e0baf11ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "9bbd4dc1e2ce9efa",
+      "bd7a8e7750251629"
+    ]
+  },
+  {
+    "id": "92ebfb8c0bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "5fd98c2c08611b10",
+      "9e819ee8f30906f0"
+    ]
+  },
+  {
+    "id": "e3d870e2085511ebbd59ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "0687c5fd76eee33f",
+      "1e194729d966ce4b",
+      "3747ea3a43cccdad",
+      "be0b78f403ecff22"
+    ]
+  },
+  {
+    "id": "551d82440bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "8815c1f44a7501f4",
+      "c37e10d0ad88ce4d"
+    ]
+  },
+  {
+    "id": "1c5985f60bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "3a5d8b30958151b4",
+      "f2d32ec726684877"
+    ]
+  },
+  {
+    "id": "963fffd60bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "1a076975b6cbb239",
+      "e6c3799d5f9c2ec6"
+    ]
+  },
+  {
+    "id": "a3c4c000087811ebbd67ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "2eaadf35dab9dd67",
+      "497a675f4ad99d9c",
+      "696a014d7305add5",
+      "ee35c812b40b23fe"
+    ]
+  },
+  {
+    "id": "8dab3a8e0bb011ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "1553aa9709ba93cf",
+      "6c93d78ce09b967a"
+    ]
+  },
+  {
+    "id": "84798504087911ebbd67ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "10dbdd23486d221f",
+      "453ac74da0cc1470"
+    ]
+  },
+  {
+    "id": "adccf35b087911ebbd67ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "108c23889a23af1b",
+      "8451b25a55be15f4",
+      "8b4e8837f6558f30",
+      "a8c68056c5a218cf"
+    ]
+  },
+  {
+    "id": "5ff291a80bda11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "c50fb85bda9fa576",
+      "fa7dcea620997212"
+    ]
+  },
+  {
+    "id": "7b3f24c80bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "16655ea049aa75f6",
+      "51196b96c3979e98"
+    ]
+  },
+  {
+    "id": "3f2eb0120baf11ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "13c7400ba2d26926",
+      "cdadb8423455882c"
+    ]
+  },
+  {
+    "id": "5b44ffb00bda11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "090e0cd53de53b36",
+      "882b85f3989830f8"
+    ]
+  },
+  {
+    "id": "61b28c2609a411ebbdb0ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "ea51d3feb5b998d4",
+      "ff55f2c3c1a9f750"
+    ]
+  },
+  {
+    "id": "7b0efff80bda11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "70685757979ccb70",
+      "9525a1c7aaf521b1"
+    ]
+  },
+  {
+    "id": "401523e608ce11ebbd94ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "0c3a2818c636c9e7",
+      "0cf0f3dbcce1e0bc",
+      "1963df2e225e6fa3",
+      "644176084d4f1463"
+    ]
+  },
+  {
+    "id": "51ce8b560bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "6fb296b509bca211",
+      "d6938b5656d2b03b"
+    ]
+  },
+  {
+    "id": "367b700c0bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "269c4323f36b700c",
+      "e43884db1b6f914e"
+    ]
+  },
+  {
+    "id": "fe8957e60bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "07a39d68fa3edc25",
+      "5ba2e5fa3a754aac"
+    ]
+  },
+  {
+    "id": "8e46057e092a11ebbdaeac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "2bb647c43e1bd127",
+      "9b12c7d6439b552b"
+    ]
+  },
+  {
+    "id": "414aedec08d611ebbd98ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "028e70c787299616",
+      "2ec832e4771e7f79",
+      "71907838c2d92db2",
+      "94befbce19626c03"
+    ]
+  },
+  {
+    "id": "b77f7e4a0bda11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "54af54e836cdfd72",
+      "d2a1179704862683"
+    ]
+  },
+  {
+    "id": "3972d2b60baf11ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "16f3e0dbba0ffce8",
+      "d15b0da5ff4db883"
+    ]
+  },
+  {
+    "id": "502b761c08cf11ebbd95ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "4c178363d5e222be",
+      "6125466b70a8e6a1",
+      "be6ac644f7b4b4f4",
+      "c9baffb25303cb89"
+    ]
+  },
+  {
+    "id": "bbefa25e08cc11ebbd93ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "674fa05008775af1",
+      "72eca701f13215f5",
+      "a16073a6becf77fe",
+      "afc1651e2919927c"
+    ]
+  },
+  {
+    "id": "83b32479087811ebbd67ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "768c6ebb8e93aa1b",
+      "76a0002e583fce0c"
+    ]
+  },
+  {
+    "id": "b9687149089811ebbd77ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "0b4f7fc75a04ebfc",
+      "812d9b21559b83d7",
+      "b19e2a7bdebc7fda",
+      "c735ddb302211d41"
+    ]
+  },
+  {
+    "id": "cd38b7580bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "260e0390c2fb8594",
+      "cba9e4e17ed96a29"
+    ]
+  },
+  {
+    "id": "36ba28ed089611ebbd76ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "8d2ea29ccdad0c7d",
+      "b730f8d6bfe1cc1f"
+    ]
+  },
+  {
+    "id": "aa75b4ba0baf11ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "03b5df40fed2d1cb",
+      "72a438d6a5f41496"
+    ]
+  },
+  {
+    "id": "830c657908b611ebbd88ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "22a4334900efbb92",
+      "76b8e6f17d5aa73c",
+      "a0034ce6d7f925cc",
+      "fca8836b08c7977a"
+    ]
+  },
+  {
+    "id": "57f2630e08ae11ebbd83ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "aa8203104c9f4325",
+      "be26630a6716db5d"
+    ]
+  },
+  {
+    "id": "70df5f5308f411ebbdaaac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "0631d214a85a5452",
+      "4b94835b9798f07c"
+    ]
+  },
+  {
+    "id": "dd01c8180bd911eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "1a6665c6ac167e03",
+      "bdc2c426e8d2e7ed"
+    ]
+  },
+  {
+    "id": "2e294eec0bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "7384ab9d5129da95",
+      "a932613b06e7cf44"
+    ]
+  },
+  {
+    "id": "4b02c53e0bd911eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "92577b3f5c7a0139",
+      "cd8f922f69ce1371"
+    ]
+  },
+  {
+    "id": "6ebd19c00bd911eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "73af8bf6c28b3c2c",
+      "c75f9b70db592d11"
+    ]
+  },
+  {
+    "id": "dc6abf5c08a211ebbd7bac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "10c56ac2757c4d91",
+      "413affc9e331380e",
+      "56762dc55ca5bdb6",
+      "bd74c6d616f02df8"
+    ]
+  },
+  {
+    "id": "1b36941208a911ebbd7fac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "392a999007f46ec8",
+      "4683fe24d2f7d7e5",
+      "d1be0fa4fdd74d15",
+      "e0737c6fac4d8e1d"
+    ]
+  },
+  {
+    "id": "32c37ce40bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "f0ddfc93004083b7",
+      "f30cf45e6801b6ac"
+    ]
+  },
+  {
+    "id": "0dc9691b087911ebbd67ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "570ece7213e82cdf",
+      "729cc36c6791f52a",
+      "e2a222762058d9a3",
+      "eb60a55b9c225939"
+    ]
+  },
+  {
+    "id": "d3c6d69e085511ebbd59ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "8b142a33451d96e0",
+      "9ab57c2fdc4d612d"
+    ]
+  },
+  {
+    "id": "360766220bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "9b2e8c931c9b2d3a",
+      "cde469fbbdb45d25"
+    ]
+  },
+  {
+    "id": "41e2469e0bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "501a530396393b17",
+      "a51471e835caa380"
+    ]
+  },
+  {
+    "id": "b8e0d8400baf11ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "0ccb3e994c8d254d",
+      "732b04b1dd13177f"
+    ]
+  },
+  {
+    "id": "13d1edf40bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "0cf10103ae3eb995",
+      "122566f93d406caf"
+    ]
+  },
+  {
+    "id": "fb7c4f940bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "600e1b1caac0f040",
+      "76e6ee6f05344bc9"
+    ]
+  },
+  {
+    "id": "85a19e3808ad11ebbd83ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "17275e264315dedd",
+      "60766373ef4d5a94",
+      "9bc37335ceb8c985",
+      "def9f68f985afc0d"
+    ]
+  },
+  {
+    "id": "80d7ef24088011ebbd6cac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "01e472f507ee69d5",
+      "51a67a22b9e378eb",
+      "a47327a8fd9b7d72",
+      "d2e74a61bb55f132"
+    ]
+  },
+  {
+    "id": "49fb861408a311ebbd7bac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "20abd83afa08e69a",
+      "b629f7ba7532e35d",
+      "c3a851d4b7cf9702",
+      "e9a1818c23ce8794"
+    ]
+  },
+  {
+    "id": "d37ac8a40bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "50b4f2fee90fdd72",
+      "522952d38a8353c8"
+    ]
+  },
+  {
+    "id": "0c4804540bb011ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "14c3d476d64c9295",
+      "ec7f0715edbe18db"
+    ]
+  },
+  {
+    "id": "4c87d6be087111ebbd63ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "f5a832fd4801d9ee",
+      "f7d106d4f6c8e3cd"
+    ]
+  },
+  {
+    "id": "ac2e1b900bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "2bd465288c74b448",
+      "8ba60ac5e46661fd"
+    ]
+  },
+  {
+    "id": "91e7e3780baf11ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "18d017dd39bf9b39",
+      "66fbe2eda6c1c701"
+    ]
+  },
+  {
+    "id": "3d328861086711ebbd5eac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "049687092c44e3f1",
+      "74b4137462f02ad8",
+      "960f3fef4f8093d5",
+      "aecfb304cb83f6de"
+    ]
+  },
+  {
+    "id": "3203b06209c111ebbdb0ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "80c7e7b983e165e3",
+      "bedbd23e4bb87c1f"
+    ]
+  },
+  {
+    "id": "cbf16b80089811ebbd77ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "6604e9e0c3c96938",
+      "a82d7d446cfd8f1d"
+    ]
+  },
+  {
+    "id": "a7b05294088a11ebbd6fac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "0a529199b55949cd",
+      "0c6fe4e6e1d96493",
+      "24c34d8a52c4e1b8",
+      "6cd02119e68fb7dd"
+    ]
+  },
+  {
+    "id": "dbe756ba0bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "0ecd9454353ddf5b",
+      "5b8b9cdd5a0563c3"
+    ]
+  },
+  {
+    "id": "8b8aa85c0bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "1f9897a16d15a3fa",
+      "27ac940e44b4d819"
+    ]
+  },
+  {
+    "id": "e4d6a06c08a111ebbd7aac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "14f712038909506c",
+      "15d5de831798ea8a"
+    ]
+  },
+  {
+    "id": "c6c356800bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "65280b9fe6f902bf",
+      "6af43145a03ec5cf"
+    ]
+  },
+  {
+    "id": "77803f9c084b11ebbd56ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "5d31b801a2b4c616",
+      "6ef0bb3e72af362d"
+    ]
+  },
+  {
+    "id": "c4f523da0bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "2a7cbddb7f9b0f4c",
+      "8761b85416bb8b96"
+    ]
+  },
+  {
+    "id": "bfb58f38089611ebbd76ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "0885c39193184229",
+      "332e0d00867b293a",
+      "59b7843310042897",
+      "ffdb842ec4979a31"
+    ]
+  },
+  {
+    "id": "6a8e2fc00bb011ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "03e4ea58785a6a18",
+      "c0644f5f506fca88"
+    ]
+  },
+  {
+    "id": "b3939df20bda11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "a9893e74a2d7ef72",
+      "bf12a773464829c0"
+    ]
+  },
+  {
+    "id": "ba015944086611ebbd5eac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "0909ffaf954759bc",
+      "583d6f9710bba46a",
+      "7232d7d68a089d26",
+      "95da153e85cc8233"
+    ]
+  },
+  {
+    "id": "0e6f502b08ec11ebbda7ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "424573b3e06b95a9",
+      "47379d1a14b87ee8"
+    ]
+  },
+  {
+    "id": "81766b800bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "01d6ea5205b2fc5e",
+      "61d433e2f9833fef"
+    ]
+  },
+  {
+    "id": "7f800bee08c511ebbd8eac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "280ded3285bde896",
+      "82ed70da029499e1",
+      "82fa9e633d39e313",
+      "d1621f1fe89ee883"
+    ]
+  },
+  {
+    "id": "56064d800bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "2007eadfd0bdcc21",
+      "94acde85982af863"
+    ]
+  },
+  {
+    "id": "9f3beeca08e911ebbda7ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "1f6c01632ab6c2b2",
+      "7a716ee9d3df0526"
+    ]
+  },
+  {
+    "id": "a2d55f5c0bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "420e0e0de26df0db",
+      "613860c7b01e339c"
+    ]
+  },
+  {
+    "id": "9d2db9820bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "4b96ffc03063f310",
+      "61cb36b024ac258f"
+    ]
+  },
+  {
+    "id": "6d11f55308b211ebbd85ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "3f3c6b68b832727f",
+      "86d27f4283a414e4",
+      "f14ce5608bd072f5",
+      "fa033b60502d3f6f"
+    ]
+  },
+  {
+    "id": "23c786fe08d611ebbd98ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "66d97d630c081735",
+      "a3a5d74d534a0de1",
+      "ace7b11f4275b82d",
+      "be3f21b934578bb3"
+    ]
+  },
+  {
+    "id": "7603449c08e711ebbda6ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "30b080767a6c6b79",
+      "35b52053e2575eec"
+    ]
+  },
+  {
+    "id": "a0ed670b08bf11ebbd8aac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "7354152b43243e09",
+      "8f00fc8da9976f84",
+      "d14f83beb951877a",
+      "fe70c22c128e5b99"
+    ]
+  },
+  {
+    "id": "3b744aa00bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "57d495bb3a45b87c",
+      "5a939fec39f6ec06"
+    ]
+  },
+  {
+    "id": "f38f2c1c086211ebbd5eac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "69f6b83ca3fbe2b3",
+      "b0868ca30cd8f5fa"
+    ]
+  },
+  {
+    "id": "738977920bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "adeeba1653df7add",
+      "e752ff641c7a0f51"
+    ]
+  },
+  {
+    "id": "ed0838b508dc11ebbd9dac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "aebfba9557f90d56",
+      "dbb22da156a2d3df"
+    ]
+  },
+  {
+    "id": "60b89f620bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "2ec9f21a3471e5ad",
+      "45ab3cda157f2c7a"
+    ]
+  },
+  {
+    "id": "3e15be5a0baf11ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "5a1ce3c5fdf1eb05",
+      "77f774a5397dc62f"
+    ]
+  },
+  {
+    "id": "e08e5e5008d311ebbd96ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "47c49271d93348f9",
+      "566366d4748081d6",
+      "cd97f786df61e180",
+      "ef6fe663ca66c981"
+    ]
+  },
+  {
+    "id": "246985c00bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "19bce29faee03b07",
+      "7e6525138cf845f0"
+    ]
+  },
+  {
+    "id": "ea4b9b43085b11ebbd5cac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "966e0bf77edc90c8",
+      "dcf52338c9471f0c"
+    ]
+  },
+  {
+    "id": "0d3fcc480bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "21575733db5a412e",
+      "3709a252ff69014f"
+    ]
+  },
+  {
+    "id": "3f83583f08a711ebbd7fac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "361a5fd0a2478f0d",
+      "af0c802e07b96c19"
+    ]
+  },
+  {
+    "id": "51e8895608d711ebbd9aac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "1bbed39bb212bba4",
+      "35182004e9544799",
+      "8cfca66e2a995556",
+      "941bc40b4fb40b51"
+    ]
+  },
+  {
+    "id": "6a701bca0bb011ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "4a39aa2f04e26f7e",
+      "8b1c2f08ff8f1313"
+    ]
+  },
+  {
+    "id": "2f6b6a520bb011ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "132a746721e11e10",
+      "ed4639c0b185bdec"
+    ]
+  },
+  {
+    "id": "2a21a430089f11ebbd78ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "64e9298a2177e96b",
+      "7b04f124a35f885a",
+      "d18d4d28dc2c3f0c",
+      "e70690142a57fbd5"
+    ]
+  },
+  {
+    "id": "be079fca0baf11ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "372ab01d481d4ee0",
+      "67a235161d9ba6c0"
+    ]
+  },
+  {
+    "id": "543bbebc0bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "36d40516e7726253",
+      "7dfc9cab55044250"
+    ]
+  },
+  {
+    "id": "7f49e96e0baf11ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "05df6da41782ba62",
+      "aecc94c7c5601996"
+    ]
+  },
+  {
+    "id": "838b8c7b086811ebbd5eac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "95ec5195719f1f79",
+      "c2a0cd187ec9324d"
+    ]
+  },
+  {
+    "id": "41b416a00bb011ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "09a2b77e8ae320e7",
+      "6efb6af6d0962369"
+    ]
+  },
+  {
+    "id": "52d807db08c611ebbd90ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "c06c1ad3b15ecdfe",
+      "d392944c3f18936b"
+    ]
+  },
+  {
+    "id": "7f6e237109c411ebbdb0ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "8f598e5154db673e",
+      "a52e8d3e6aa75bff"
+    ]
+  },
+  {
+    "id": "c3c7dd420bd911eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "8aee5159a6574d34",
+      "f6ceb4ff5a391f15"
+    ]
+  },
+  {
+    "id": "2fa40dae0bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "3e7b76bb576a2d33",
+      "5020a75f39595c52"
+    ]
+  },
+  {
+    "id": "14108dd60bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "25d3e252ef376725",
+      "5b125a21e94c5b2c"
+    ]
+  },
+  {
+    "id": "f1d6a4080bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "17393a4f037c02b7",
+      "347586857b20a2e8"
+    ]
+  },
+  {
+    "id": "307d1a700bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "759195b4d2d232f3",
+      "e6c986723acda5f8"
+    ]
+  },
+  {
+    "id": "a328c0e0099611ebbdb0ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "14e6c82f5c19d527",
+      "820c0b04edbed160"
+    ]
+  },
+  {
+    "id": "405c82e8094711ebbdaeac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "aa37bd53d888d2d3",
+      "bc15532f205a4eb4"
+    ]
+  },
+  {
+    "id": "ad95061a0bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "7690b579e0702d31",
+      "cd86b4d69f56a72f"
+    ]
+  },
+  {
+    "id": "aa0380a40bda11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "4637b0d61efd836d",
+      "8870de77089cf1b6"
+    ]
+  },
+  {
+    "id": "e23b081e08b711ebbd88ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "54406ab76ef8bff7",
+      "9f4eec3b10f19221"
+    ]
+  },
+  {
+    "id": "c7d040e80bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "392ce1eb66f95617",
+      "740f9bf2e5852eaa"
+    ]
+  },
+  {
+    "id": "7506bf7a0bd911eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "1c6d64d11146fa2c",
+      "9e7f40cbf0ec1a6b"
+    ]
+  },
+  {
+    "id": "86f1ef300bb011ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "503d0489ed68bbf5",
+      "57e61a7e007f1011"
+    ]
+  },
+  {
+    "id": "bee3df740bd911eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "44eaff4cf03a44ec",
+      "ec838c40fd2416ff"
+    ]
+  },
+  {
+    "id": "5d6e00200bda11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "3eeac8c1dad9da51",
+      "c6cea3fe102c0400"
+    ]
+  },
+  {
+    "id": "4e39ce420bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "76d4c6bc785fd7c2",
+      "cf3a6ca2099d3941"
+    ]
+  },
+  {
+    "id": "fbf0343d088a11ebbd6fac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "216adb2d5b954221",
+      "8f3455ad7937d447"
+    ]
+  },
+  {
+    "id": "43dd26de086211ebbd5dac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "a6ea85d4f2f1887e",
+      "de4adc76cdfefe05"
+    ]
+  },
+  {
+    "id": "cd45d99808f211ebbdaaac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "14e93a73bcb2ea73",
+      "98044f3f5265263c"
+    ]
+  },
+  {
+    "id": "360a02a00bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "1baa09301f565eb2",
+      "ab89c5dc97986a6d"
+    ]
+  },
+  {
+    "id": "e053179a0bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "691944546d263423",
+      "e35327aef06862d3"
+    ]
+  },
+  {
+    "id": "80f49d840bd911eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "5d888e638dbec6ce",
+      "a7336840ce81c9a8"
+    ]
+  },
+  {
+    "id": "5e02b99208b811ebbd88ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "5bb6ef327675334e",
+      "7023d229ea811a5c",
+      "9f0f8e2f3dd92d3c",
+      "cdc2977c5ba0a06c"
+    ]
+  },
+  {
+    "id": "3dd414d2095211ebbdaeac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "a0446f047449e95e",
+      "f92138109f5db8db"
+    ]
+  },
+  {
+    "id": "e62621160bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "98dff4488b960814",
+      "aca44582e4fd6a2f"
+    ]
+  },
+  {
+    "id": "3bb977160bda11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "625400f9e6cb463e",
+      "7be341f0fe3234b5"
+    ]
+  },
+  {
+    "id": "9e57efbe0bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "a3db819cccf43a08",
+      "fce090d27bfaf56b"
+    ]
+  },
+  {
+    "id": "16cbb9f40bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "96f10164e1bde88c",
+      "b59ef44f5ad512a3"
+    ]
+  },
+  {
+    "id": "c37b86260bda11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "503c86b8edcbc242",
+      "e0b140b4ea7e3f82"
+    ]
+  },
+  {
+    "id": "6d48acde08a111ebbd79ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "13d65ef675637260",
+      "60c617c5e8f538b1"
+    ]
+  },
+  {
+    "id": "241a9d0c0bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "b2bbbc3cc6bbf281",
+      "c5053c5b24178eaf"
+    ]
+  },
+  {
+    "id": "44d17fa408d711ebbd9aac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "0210f42d3b99c882",
+      "a922585a767e07c9"
+    ]
+  },
+  {
+    "id": "0585c9aa087f11ebbd6bac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "241b1e036616fe9f",
+      "42f5c3809e555af5",
+      "999f757f07bd2c2c",
+      "f14ce5608bd072f5"
+    ]
+  },
+  {
+    "id": "466512b5088e11ebbd70ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "51bc047d9cc5d10a",
+      "6e07d3c27c061d0b",
+      "9557f43df326fd3e",
+      "fad9adba0cbe7fd9"
+    ]
+  },
+  {
+    "id": "38573b3e0bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "1e4b6367ab87df7a",
+      "fe78a11ba4f7130b"
+    ]
+  },
+  {
+    "id": "df7778ba0baf11ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "3e69cb21b4013ba1",
+      "d47a820609a761be"
+    ]
+  },
+  {
+    "id": "d966c61208ab11ebbd82ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "beb9ba689eb1f03b",
+      "bfc8eef902029947",
+      "cbde8d06791e1b4e",
+      "ea7a5a50f8a971c3"
+    ]
+  },
+  {
+    "id": "3705552a0bb011ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "7d7ed35f9407b0a9",
+      "ccc76c4c595244d3"
+    ]
+  },
+  {
+    "id": "3664c4fa08f811ebbdaaac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "266671562d623c4b",
+      "d3307b9a966c3f7b"
+    ]
+  },
+  {
+    "id": "56a8541e0bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "428fb98f4aa67e7a",
+      "8230904605de48c7"
+    ]
+  },
+  {
+    "id": "ea4e1a1c08dc11ebbd9dac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "8a35115aee9713d2",
+      "ed86549351ff560e"
+    ]
+  },
+  {
+    "id": "93c91a920bda11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "132e3d1868fa968e",
+      "96db0153d3db1129"
+    ]
+  },
+  {
+    "id": "5029152e085d11ebbd5cac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "4111d57aa5b0a4cd",
+      "8371f8e1e58158f9"
+    ]
+  },
+  {
+    "id": "e88629000bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "0c9cb9a4ff935bd4",
+      "3fea5ee9baf0f02b"
+    ]
+  },
+  {
+    "id": "0923e15e0bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "199c6da35b49fffa",
+      "c6cb7eb072a324cb"
+    ]
+  },
+  {
+    "id": "bf29f36c0bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "c50c1166127ca2e1",
+      "ed6dd0171e412afa"
+    ]
+  },
+  {
+    "id": "c9c9b1b208b311ebbd86ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "344f381bcfab6ee5",
+      "69846afc0cf1ff02"
+    ]
+  },
+  {
+    "id": "3ce8faa40bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "1f7097d38b43c30d",
+      "fa85c568975bdb47"
+    ]
+  },
+  {
+    "id": "d57ccc52087b11ebbd69ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "114b4fd435daee4f",
+      "1be55c0afab3ac52",
+      "3deb09ab0a38b2bd",
+      "6260bfd3191fc147"
+    ]
+  },
+  {
+    "id": "88e62716086f11ebbd62ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "4a2097a47e480913",
+      "6ed332cbf1984cb7"
+    ]
+  },
+  {
+    "id": "57e10b360bb011ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "76b8bfc2ff8be538",
+      "90cc7ed356dcea98"
+    ]
+  },
+  {
+    "id": "62daa6f7086e11ebbd62ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "60780d56aba77f45",
+      "cbb5b210afb3dc4b"
+    ]
+  },
+  {
+    "id": "ae08cb4a0bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "1c1fa5bd7dbaae4f",
+      "4b88014d44f0cf4c"
+    ]
+  },
+  {
+    "id": "ffb2f58a08dc11ebbd9dac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "442f0dd7d55e33b9",
+      "4bb6c4c045def0bd",
+      "b6d03397555e245e",
+      "e4d785b20a309c7c"
+    ]
+  },
+  {
+    "id": "73dcc04808de11ebbd9eac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "53fb13773c19a7ab",
+      "8acd041c280b097d",
+      "9501c6aecfdf0ddb",
+      "d87c5b7755156443"
+    ]
+  },
+  {
+    "id": "4b692f960bb011ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "d4385d00206d961e",
+      "f5220eeb86c3322a"
+    ]
+  },
+  {
+    "id": "ef0e486b08aa11ebbd80ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "2a6ea19ed7d9275f",
+      "82a68ec5d5a59f45"
+    ]
+  },
+  {
+    "id": "74cc87600bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "9149561c516e71e9",
+      "ddb3e46515b4edd6"
+    ]
+  },
+  {
+    "id": "de77cd6a0bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "079524d5d1876d2e",
+      "b710517a9780679a"
+    ]
+  },
+  {
+    "id": "eb1cdaa60bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "51cedd345a38bcce",
+      "e75f14b561f5bfd6"
+    ]
+  },
+  {
+    "id": "a87474d20bda11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "48315a6adb0082f4",
+      "bf12a773464829c0"
+    ]
+  },
+  {
+    "id": "13437401084a11ebbd55ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "2fc6460f1c0127b7",
+      "4756706294d74129",
+      "4effff5ca5472019",
+      "9858d4257342a5d0"
+    ]
+  },
+  {
+    "id": "e1a43dce086e11ebbd62ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "27ddcdae8f48b6da",
+      "4bd478a02844f6a8",
+      "5e3dc8224c159710",
+      "cde16f898dad9546"
+    ]
+  },
+  {
+    "id": "19c6822a08e711ebbda5ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "2fef804fd824ccb5",
+      "845365217024eeb3",
+      "d5eeb01dab8a3eb5",
+      "dec7eee55fc4bc0f"
+    ]
+  },
+  {
+    "id": "2399e5200bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "6234972943ea2a64",
+      "74cc812b2a77e98d"
+    ]
+  },
+  {
+    "id": "81ebf28e089411ebbd75ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "7fb9be61e27ececc",
+      "f7325f95c759f267"
+    ]
+  },
+  {
+    "id": "5b66327608f011ebbda8ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "81f30527287c5fd1",
+      "8eedca2eee3a522c"
+    ]
+  },
+  {
+    "id": "dc4754a80bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "0a325e09592a59f0",
+      "7cbbd5a6c68ac638"
+    ]
+  },
+  {
+    "id": "6d2f94300bb011ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "232fe226773dfe1e",
+      "c99293af88ae60ce"
+    ]
+  },
+  {
+    "id": "58a0b3480bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "2c8b30f6ceddca31",
+      "96db0153d3db1129"
+    ]
+  },
+  {
+    "id": "54a7772a0bb011ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "819c68ac6c3cc654",
+      "833371d3cb521c36"
+    ]
+  },
+  {
+    "id": "49480961087e11ebbd6bac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "e4b20851a3598bf9",
+      "f184577ec73bdfd7"
+    ]
+  },
+  {
+    "id": "e7fafa0c08d011ebbd95ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "0225fd928ed91834",
+      "14bfd4dcca0d9937",
+      "2961a19fe6bd2873",
+      "53d7fb42b4c8860c"
+    ]
+  },
+  {
+    "id": "48ad0aca0bb011ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "07edab639a9ea92a",
+      "adf55783a7542429"
+    ]
+  },
+  {
+    "id": "aa73a9fb08b611ebbd88ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "298da1aaf7735fbc",
+      "5b5b6a1bf452daf8",
+      "a070e34bfac7d9d7",
+      "b87453045ac30576"
+    ]
+  },
+  {
+    "id": "d39db00008c711ebbd91ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "088fa28c85fbb31d",
+      "ea8c7ec3c2234ff7"
+    ]
+  },
+  {
+    "id": "2d94661c0bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "0766c87a6eb485fc",
+      "a8d62d4d676ca2d2"
+    ]
+  },
+  {
+    "id": "3451a87208e711ebbda5ac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "7df28daee395fa1e",
+      "bfd60aa2fb6e66b6"
+    ]
+  },
+  {
+    "id": "0105676c0bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "0e7e5cf6e8abf1e1",
+      "43f2b66977094d4a"
+    ]
+  },
+  {
+    "id": "533de90c0bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "745a5f47210611e4",
+      "fd94b2d72deafc61"
+    ]
+  },
+  {
+    "id": "3752e3b80bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "18bed163f18e60c1",
+      "c33362168aa0e0c9"
+    ]
+  },
+  {
+    "id": "83a016220bb011ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "5873621beede9b30",
+      "6e61cc421cc6ad81"
+    ]
+  },
+  {
+    "id": "7d61c5d408c811ebbd91ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "1586681f7c71b08a",
+      "2c036019fe3c792c",
+      "59d7d62c1d861fca",
+      "69c121fb1035e877"
+    ]
+  },
+  {
+    "id": "782f0c160bd911eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "90f5b267164ab4ad",
+      "b55f98e0426e77c1"
+    ]
+  },
+  {
+    "id": "6d7bf7660bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "517d262f8740f87d",
+      "b33420ead8d9660c"
+    ]
+  },
+  {
+    "id": "19f438da0bdc11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "8205ec009be71e74",
+      "a3f3a1b6652714d0"
+    ]
+  },
+  {
+    "id": "1c7876600bb011ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "132efdb6dc556e24",
+      "5b48d276d7a20e78"
+    ]
+  },
+  {
+    "id": "8997238e0bda11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "2607bb9d0d22679b",
+      "464c0841c96a7944"
+    ]
+  },
+  {
+    "id": "74cdf3ac0bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "281d707940debc45",
+      "50107e7837ad18ff"
+    ]
+  },
+  {
+    "id": "0cebab5a088011ebbd6cac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "07464f8701ac2111",
+      "6f88eda62764f9eb",
+      "706d4b41fd193871",
+      "b250b13e8a15307c"
+    ]
+  },
+  {
+    "id": "5a8cbfba0bb011ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "0a52a37c7b4bcc0d",
+      "b90fcad294508982"
+    ]
+  },
+  {
+    "id": "5c67a4c00bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "f29eda31845e83f4",
+      "f5db20d466712e5c"
+    ]
+  },
+  {
+    "id": "f362a2ba0bae11ebab90acde48001122",
+    "type": "inference",
+    "gold_ids": [
+      "bbd30b1e60deae42",
+      "f2c91599d6155a00"
+    ]
+  },
+  {
+    "id": "e192e68d08cd11ebbd93ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "0932b5cda254181e",
+      "7d5d53bbac892bf1",
+      "7e7e94394b7e9f76",
+      "a330bf22dc84a075"
+    ]
+  },
+  {
+    "id": "ef8e26c608dd11ebbd9eac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "783b7eb01dec6c84",
+      "80d6f4b85f85e2c7"
+    ]
+  },
+  {
+    "id": "28b6cbf808d511ebbd98ac1f6bf848b6",
+    "type": "bridge_comparison",
+    "gold_ids": [
+      "01b36160e2274ade",
+      "18e0d286ef21e7ad",
+      "2f14fe7299d979bb",
+      "9ba4e88c99c5e72b"
+    ]
+  },
+  {
+    "id": "505a63d40bd911eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "3c0b21684e01bf70",
+      "77ef22f45351b9e1"
+    ]
+  },
+  {
+    "id": "4040925c0bde11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "4502e8638ee0b19e",
+      "90bad62a6a7426da"
+    ]
+  },
+  {
+    "id": "a9f8a706086511ebbd5eac1f6bf848b6",
+    "type": "comparison",
+    "gold_ids": [
+      "4c437c7e7d0a7857",
+      "b293850ce47f7528"
+    ]
+  },
+  {
+    "id": "8ee8259e0bdb11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "0a8d444312856c19",
+      "2c6fb7555e886960"
+    ]
+  },
+  {
+    "id": "d3703f600bdd11eba7f7acde48001122",
+    "type": "compositional",
+    "gold_ids": [
+      "2cf2725f2b6f3c9a",
+      "bd73a835ae8a74b8"
+    ]
+  }
+]

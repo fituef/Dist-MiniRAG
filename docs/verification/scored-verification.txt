@@ -1,0 +1,2 @@
+r3 PASS aggregate verification (stored scores, not raw answers)
+r4 PASS aggregate verification (stored scores, not raw answers)

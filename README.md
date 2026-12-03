@@ -1,6 +1,6 @@
-# Dist-MiniRAG R5 — submission release candidate
+# Dist-MiniRAG R5.7 — research software and numerical artifacts
 
-Research code and numerical artifacts for semantic sharding, selective retrieval and controlled evidence utilization. **Not yet published; not an anonymous release.** The R5 paper is distributed separately. Stage V (R2–R4) is a separately rebuilt, transductive HotpotQA pool, not exact original Stage III reproduction.
+Research code and numerical artifacts for semantic sharding, selective retrieval and controlled evidence utilization. **Not yet published; not an anonymous release.** The R5.7 submission manuscript is distributed separately. Stage V (R2–R4) is a separately rebuilt, transductive HotpotQA pool, not exact original Stage III reproduction.
 
 ## Quick CPU verification
 Python 3.11, NumPy, pandas and scikit-learn; see `.github/workflows/tests.yml` for exact CPU test dependencies.
@@ -9,6 +9,7 @@ pip install numpy==2.1.3 pandas==2.2.3 scikit-learn==1.6.1
 python -m unittest discover -s tests -v
 python scripts/audit_artifacts.py
 python scripts/verify_scored.py
+python scripts/verify_stage_vi.py
 sha256sum -c MANIFEST.sha256
 ```
 Stored text-free scores permit checking aggregates, not recomputing EM/F1 from answer strings. Archived Stage I–IV raw traces are incomplete; the original audit covers specified artifact CSVs, not complete gRPC reproduction.
@@ -31,4 +32,14 @@ python scripts/r5_statistics.py --r3 /path/to/r3_extracted --r4 /path/to/r4_extr
 The R5 statistical family is the eight previously reported R3/R4 F1 contrasts; 100,000 paired resamples, Bonferroni-adjusted percentile intervals. It is a post-hoc sensitivity analysis, not a new GPU run. `scripts/rebuild_stage_v.py` implements the Kaggle sampling/embedding protocol with pinned upstream revisions; syntax checked but not executed against upstream in R5. It is a candidate rebuild, not a guaranteed byte-identical reproduction. Never silently substitute rebuilt vectors or query IDs into frozen replay.
 
 ## Publication gate
-See `DATA_LICENSE.md`, `docs/RELEASE_GATE.md` and `docs/R4_PROTOCOL.md`. Raw passage/question/answer text, predictions, model weights and the private annotation sheet are deliberately excluded. Code retains the original MIT license; numeric artifacts and identifiers still require redistribution review. Verify author metadata, confirm conference anonymity and deadline, run CI on the actual remote repository, check attribution and obtain a stable public URL before submitting. No DOI or public URL has been fabricated.
+See `DATA_LICENSE.md`, `docs/RELEASE_GATE.md` and `docs/R4_PROTOCOL.md`. Raw passage/question/answer text, predictions, model weights and the private annotation sheet are deliberately excluded. Code retains the original MIT license; numeric artifacts and identifiers still require redistribution review. Verify author metadata, attribution and redistribution terms, and run CI on the actual remote repository. The conference submission is single-blind. The repository URL is recorded in CITATION.cff; the R5.7 release tag is proposed, not yet published.
+
+## Stage VI — rebuilt-pool diagnostics (R5.7)
+
+Stage VI is additional exploratory evidence, not recovery of the original Stage I, III or IV-A inputs. The historical IV-A corpus sizes remain unknown. See [protocol and verification](docs/stage_vi/README.md) and [release notes](docs/RELEASE_NOTES_R5.7.md).
+
+- `artifacts/stage_vi/b1`: pair-cut diagnostics, six gRPC runs and 1,800 timed query records. Broadcast/Fixed-5 mean per-run p95: 444.95/339.47 ms (rebuilt HotpotQA, NumPy exact, single host, injected delay).
+- `artifacts/stage_vi/b4`: new 2WikiMultiHopQA and MuSiQue pools (2,126 and 4,518 distinct paragraphs; 300 queries each), 20 aggregate rows and 6,000 retrieval traces with identifiers, not text.
+- `scripts/verify_stage_vi.py`: verifies stored RPC summaries and external retrieval metrics from identifiers; no new GPU or RPC run. No independent timing reproduction or original-pool recovery is claimed.
+
+The code and artifacts are intended for public release subject to third-party redistribution review (`DATA_LICENSE.md`). No manuscript, frozen source text, model weights or raw generated answers are included in this package.

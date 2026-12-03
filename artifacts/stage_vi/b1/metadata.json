@@ -1,0 +1,48 @@
+{
+  "status": "NEW_REBUILT_STAGE_V_DIAGNOSTIC_NOT_ORIGINAL_STAGE_I_III",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_count": 5,
+  "cpu_affinity": 5,
+  "grpc": "1.80.0",
+  "numpy": "2.3.5",
+  "backend": "NumPy exact",
+  "query_count": 300,
+  "passage_count": 8819,
+  "clients": 16,
+  "delay_ms": 30,
+  "runs_per_policy": 3,
+  "hashes": {
+    "passages.json": "d44f78793bdaa155e00eb360252266700c7dce0fd61cddf04e2a38267c1e985d",
+    "queries.json": "cb26651af911cc73852fc9c259698522427fb1f84dfe7d6c86125271d1a9a818",
+    "owners.json": "5f590e48751c9849ce804daeeac0a1b4a49ce1d496543eb7f0b38a3b57427485",
+    "directory.json": "56a4d8205d92bd3ab92b0f702a96a907a49a219da166e0031088e6a7bb8a6f30",
+    "vectors.npz": "52ef766402caee9d9312c82eaed68ba4f354ef1fb964f992cfda65e45decb385",
+    "provenance.json": "6d5abab8a8427c6276b208f239e5fee28d242153a77ece928cfaab7c60d91ce9"
+  },
+  "pair_cut": [
+    {
+      "num_shards": 8,
+      "mode": "hash",
+      "min_shard": 1036,
+      "max_shard": 1165,
+      "mean_shard": 1102.4,
+      "std_shard": 40.6,
+      "skew_ratio": 1.12,
+      "tiny_shards_lt100": 0,
+      "pair_cut_ratio": 0.875
+    },
+    {
+      "num_shards": 8,
+      "mode": "semantic_frozen",
+      "min_shard": 834,
+      "max_shard": 1390,
+      "mean_shard": 1102.4,
+      "std_shard": 156.9,
+      "skew_ratio": 1.67,
+      "tiny_shards_lt100": 0,
+      "pair_cut_ratio": 0.8226
+    }
+  ],
+  "resume_supported": true
+}

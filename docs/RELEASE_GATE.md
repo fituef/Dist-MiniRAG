@@ -7,3 +7,6 @@
 - [ ] Actual GitHub CI, GPU replay, candidate upstream rebuild and original Stage I–IV full replay (original raw inputs missing).
 - [ ] Stable public URL/version, add URL to manuscript, recompile and submit. Check whether submission is still accepted.
 - [ ] Manual semantic adjudication of 138 gold-only EM failures (not required for numerical claims; not completed).
+
+## R5.7 addition
+- Stage VI evidence and offline verification included. Original historical records remain unavailable; replacement-evidence gate requires author acceptance. Remote CI and redistribution review remain unconfirmed.

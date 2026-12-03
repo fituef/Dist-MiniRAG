@@ -1,0 +1,33 @@
+{
+  "status": "NEW_EXTERNAL_POOL_NOT_ORIGINAL_IV_A",
+  "dataset": "awinml/musique",
+  "revision": "3ac762478df3609852f18dd33652a16820660a5e",
+  "fingerprint": "8049d2d3ce4b6142",
+  "split": "validation",
+  "sample_seed": 2026,
+  "partition_seed": 42,
+  "sampling": "first 300 valid unique question texts/IDs in seeded shuffle; pool is union of their contexts; no original ID list available",
+  "queries": 300,
+  "raw_paragraph_occurrences": 5998,
+  "unique_paragraphs": 4518,
+  "rejected_invalid_rows_before_sample_complete": 0,
+  "strata": {
+    "3hop": 119,
+    "4hop": 46,
+    "2hop": 135
+  },
+  "gold_counts": {
+    "3": 119,
+    "4": 46,
+    "2": 135
+  },
+  "deduplication": "repository deduplicate_paragraph: first 16 hex SHA256(title||title: joined stripped sentences); MuSiQue paragraph_text treated as one sentence",
+  "model_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "versions": {
+    "datasets": "4.8.5",
+    "numpy": "2.1.3",
+    "sklearn": "1.6.1",
+    "faiss": "1.16.0",
+    "torch": "2.11.0+cu130"
+  }
+}

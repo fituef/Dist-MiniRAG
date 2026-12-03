@@ -11,7 +11,9 @@ venv/
 .pytest_cache/
 
 # Generated gRPC stubs & runtime shards
-src/dist_minirag/proto_gen/
+src/dist_minirag/proto_gen/*
+!src/dist_minirag/proto_gen/dist_minirag_pb2.py
+!src/dist_minirag/proto_gen/dist_minirag_pb2_grpc.py
 runtime_shards/
 outputs/
 *.index
