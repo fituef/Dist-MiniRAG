@@ -1,0 +1,51 @@
+# Local v5.8.0 verification
+CPU checks in local environment; no remote CI or fresh GPU replay.
+Python 3.13.5
+test_capacity_balanced_respects_upper_cap (test_core.TestDistMiniRAGCore.test_capacity_balanced_respects_upper_cap) ... ok
+test_em_f1_strict_yes_no_and_bootstrap_ci (test_core.TestDistMiniRAGCore.test_em_f1_strict_yes_no_and_bootstrap_ci) ... ok
+test_end_to_end_in_memory_broadcast_equals_global_exact (test_core.TestDistMiniRAGCore.test_end_to_end_in_memory_broadcast_equals_global_exact) ... ok
+test_global_max_score_fusion_deduplicates (test_core.TestDistMiniRAGCore.test_global_max_score_fusion_deduplicates) ... ok
+test_normalized_coordinator_prevents_unbounded_growth (test_core.TestDistMiniRAGCore.test_normalized_coordinator_prevents_unbounded_growth) ... ok
+test_owner_coverage_upper_bound_and_decomposition (test_core.TestDistMiniRAGCore.test_owner_coverage_upper_bound_and_decomposition) ... ok
+test_routing_temperature_dispersion_and_bounds (test_core.TestDistMiniRAGCore.test_routing_temperature_dispersion_and_bounds) ... ok
+test_analysis (test_r3.TestR3.test_analysis) ... ok
+test_metrics (test_r3.TestR3.test_metrics) ... ok
+test_context_interventions (test_r4.TestR4.test_context_interventions) ... ok
+test_paired_analysis (test_r4.TestR4.test_paired_analysis) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.025s
+
+OK
+
+[Stage2_V42_Diagnostics]
+  [OK]       stage2_balanced_sharding.csv             sha256=c349d43ad873fa52...
+  [OK]       stage2_coordinator_ablation.csv          sha256=d28255193819880b...
+  [OK]       stage2_diagnostics_charts.png            sha256=d9c3a133b315a299...
+  [OK]       stage2_graph_sensitivity.csv             sha256=6d48ebd63642f2b8...
+  [OK]       stage2_v42_owner_coverage_m8.csv         sha256=24d0fa08800a509c...
+  [OK]       v42_owner_map_m16.json                   sha256=ffce94b017dda5ed...
+  [OK]       v42_owner_map_m8.json                    sha256=4b88f45cf9aac8c1...
+
+[Stage3_External_Generalization_and_Scaling]
+  [OK]       stage3_corpus_scaling.csv                sha256=8dcc62250f756584...
+  [SKIP-PNG] stage3_external_charts.png (rendered figure omitted; source CSV verified)
+  [OK]       stage3_external_ci.csv                   sha256=bc41654a73d97426...
+  [OK]       stage3_external_retrieval.csv            sha256=94c8acc5948db24e...
+  [OK]       stage3_external_slm_answers.csv          sha256=4da3b68140b81f73...
+  [OK]       stage3_external_stratified.csv           sha256=bb3adf9f93ad4969...
+
+[Stage3C_Large_M_Shard_Scaling_M8_to_M64]
+  [OK]       stage3c_m64_ci.csv                       sha256=6248e5b4afbfa0bd...
+  [OK]       stage3c_partition_diagnostics_m64.csv    sha256=1b770f39020eca14...
+  [SKIP-PNG] stage3c_shard_scaling_charts.png (rendered figure omitted; source CSV verified)
+  [OK]       stage3c_shard_scaling_m64.csv            sha256=bb6804b017583000...
+
+=== Headline Cross-Check (M=64, 58,819 passages) ===
+  Balanced M=64 Min/Max/Skew : 25 / 1057 / 42.28x
+  Balanced SM (tau=0.05)     : Fanout=13.43 (21.0%), R@10=86.17%, AS@10=74.67%, Speedup=5.59x
+
+Audit PASSED: 15 artifacts SHA-256 verified (2 optional PNG charts skipped).
+r3 PASS aggregate verification (stored scores, not raw answers)
+r4 PASS aggregate verification (stored scores, not raw answers)
+PASS 1800 RPC traces, 6000 external traces, 20 summary rows

@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite Dist-MiniRAG."
 title: "Dist-MiniRAG: An Empirical Study of Semantic Sharding, Selective Retrieval, and Scaling for Lightweight Retrieval-Augmented Generation"
-version: "5.7.0"
+version: "5.8.0"
 license: MIT
 authors:
   - family-names: Hoang

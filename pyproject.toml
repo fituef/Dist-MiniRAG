@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "dist-minirag"
-version = "5.7.0"
+version = "5.8.0"
 description = "Dist-MiniRAG: Modular semantic sharding and selective retrieval for lightweight RAG."
 readme = "README.md"
 license = {text = "MIT"}

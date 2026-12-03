@@ -1,6 +1,6 @@
-# Dist-MiniRAG R5.7 — research software and numerical artifacts
+# Dist-MiniRAG v5.8.0 — research software and numerical artifacts
 
-Research code and numerical artifacts for semantic sharding, selective retrieval and controlled evidence utilization. **Not yet published; not an anonymous release.** The R5.7 submission manuscript is distributed separately. Stage V (R2–R4) is a separately rebuilt, transductive HotpotQA pool, not exact original Stage III reproduction.
+Research code and numerical artifacts for semantic sharding, selective retrieval and controlled evidence utilization. **Not yet published; not an anonymous release.** The R5.8 submission manuscript is distributed separately. Stage V (R2–R4) is a separately rebuilt, transductive HotpotQA pool, not exact original Stage III reproduction.
 
 ## Quick CPU verification
 Python 3.11, NumPy, pandas and scikit-learn; see `.github/workflows/tests.yml` for exact CPU test dependencies.
@@ -32,7 +32,7 @@ python scripts/r5_statistics.py --r3 /path/to/r3_extracted --r4 /path/to/r4_extr
 The R5 statistical family is the eight previously reported R3/R4 F1 contrasts; 100,000 paired resamples, Bonferroni-adjusted percentile intervals. It is a post-hoc sensitivity analysis, not a new GPU run. `scripts/rebuild_stage_v.py` implements the Kaggle sampling/embedding protocol with pinned upstream revisions; syntax checked but not executed against upstream in R5. It is a candidate rebuild, not a guaranteed byte-identical reproduction. Never silently substitute rebuilt vectors or query IDs into frozen replay.
 
 ## Publication gate
-See `DATA_LICENSE.md`, `docs/RELEASE_GATE.md` and `docs/R4_PROTOCOL.md`. Raw passage/question/answer text, predictions, model weights and the private annotation sheet are deliberately excluded. Code retains the original MIT license; numeric artifacts and identifiers still require redistribution review. Verify author metadata, attribution and redistribution terms, and run CI on the actual remote repository. The conference submission is single-blind. The repository URL is recorded in CITATION.cff; the R5.7 release tag is proposed, not yet published.
+See `DATA_LICENSE.md`, `docs/RELEASE_GATE.md` and `docs/R4_PROTOCOL.md`. Raw passage/question/answer text, predictions, model weights and the private annotation sheet are deliberately excluded. Code retains the original MIT license; numeric artifacts and identifiers still require redistribution review. Verify author metadata, attribution and redistribution terms, and run CI on the actual remote repository. The conference submission is single-blind. The repository URL is recorded in CITATION.cff; the intended release tag is v5.8.0.
 
 ## Stage VI — rebuilt-pool diagnostics (R5.7)
 
@@ -42,4 +42,8 @@ Stage VI is additional exploratory evidence, not recovery of the original Stage 
 - `artifacts/stage_vi/b4`: new 2WikiMultiHopQA and MuSiQue pools (2,126 and 4,518 distinct paragraphs; 300 queries each), 20 aggregate rows and 6,000 retrieval traces with identifiers, not text.
 - `scripts/verify_stage_vi.py`: verifies stored RPC summaries and external retrieval metrics from identifiers; no new GPU or RPC run. No independent timing reproduction or original-pool recovery is claimed.
 
-The code and artifacts are intended for public release subject to third-party redistribution review (`DATA_LICENSE.md`). No manuscript, frozen source text, model weights or raw generated answers are included in this package.
+The code and artifacts are intended for public release subject to third-party redistribution review (`DATA_LICENSE.md`). No main manuscript, frozen source text, model weights or raw generated answers are included in this package.
+
+## Companion supplementary material
+
+[Supplementary PDF](docs/supplementary.pdf) contains Tables S1–S26, Algorithm S1 and supporting figures. See [artifact index](docs/ARTIFACT_INDEX.md). The main paper is submitted separately.
