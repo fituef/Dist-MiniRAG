@@ -1,0 +1,15 @@
+{
+  "stage": "Stage3_External_Generalization_and_Scaling",
+  "elapsed_sec": 896.94,
+  "external_background_source": "microsoft/ms_marco (v1.1 train)",
+  "enable_slm": true,
+  "slm_num_q": 100,
+  "files_sha256": {
+    "stage3_corpus_scaling.csv": "8dcc62250f7565843a2a51cfd7b1a19b2fd8dbb8607df73fd0a0e8e84a2995f6",
+    "stage3_external_charts.png": "ca0922ea935be7cc018404fa85e57f3498cd5673ee5886204f0b0a03e0ba3c0a",
+    "stage3_external_ci.csv": "bc41654a73d974268eaed76915abc6ff07ee2134d95d1ecf5ed3e1c3a4b1a575",
+    "stage3_external_retrieval.csv": "94c8acc5948db24eee2ead8b3b4e66891f7ca660da2987e69cd870a5610b4433",
+    "stage3_external_slm_answers.csv": "4da3b68140b81f73affed3b6d49d5bac0ad40530b5e234ec6b3ac6bed5510f36",
+    "stage3_external_stratified.csv": "bb3adf9f93ad4969ac7ccbbcdd31c35ac116b0063b30513e1048e30dced70541"
+  }
+}

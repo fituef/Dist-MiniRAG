@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite Dist-MiniRAG."
+title: "Dist-MiniRAG: An Empirical Study of Semantic Sharding, Selective Retrieval, and Scaling for Lightweight Retrieval-Augmented Generation"
+version: "5.0.0-rc1"
+license: MIT
+authors:
+  - family-names: Hoang
+    given-names: Van Hieu
+  - family-names: Huynh
+    given-names: Ly Tan Khoa
+  - family-names: Nguyen
+    given-names: Thanh-Long
+  - family-names: Tran
+    given-names: Thien Khai

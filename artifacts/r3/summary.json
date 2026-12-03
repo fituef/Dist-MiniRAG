@@ -1,0 +1,270 @@
+{
+  "summary": [
+    {
+      "condition": "no_rag",
+      "n": 300,
+      "EM": 0.11666666666666667,
+      "F1": 0.2093430056256143,
+      "AS": 0.0
+    },
+    {
+      "condition": "gold_only",
+      "n": 300,
+      "EM": 0.54,
+      "F1": 0.6899046814698988,
+      "AS": 1.0
+    },
+    {
+      "condition": "gold_distractors",
+      "n": 300,
+      "EM": 0.48333333333333334,
+      "F1": 0.6078111333111333,
+      "AS": 1.0
+    },
+    {
+      "condition": "broadcast",
+      "n": 300,
+      "EM": 0.43333333333333335,
+      "F1": 0.5487112147112148,
+      "AS": 0.7833333333333333
+    },
+    {
+      "condition": "norm_fixed6",
+      "n": 300,
+      "EM": 0.43,
+      "F1": 0.5464889924889924,
+      "AS": 0.7666666666666667
+    },
+    {
+      "condition": "norm_sm",
+      "n": 300,
+      "EM": 0.4266666666666667,
+      "F1": 0.5409334369334369,
+      "AS": 0.76
+    }
+  ],
+  "contrasts_pp_95ci": {
+    "gold_only_minus_no_rag": {
+      "em": [
+        42.333333333333336,
+        36.666666666666664,
+        48.333333333333336
+      ],
+      "f1": [
+        48.05616758442846,
+        42.78589571459136,
+        53.4901320398603
+      ]
+    },
+    "gold_distractors_minus_gold_only": {
+      "em": [
+        -5.666666666666667,
+        -10.0,
+        -1.6666666666666667
+      ],
+      "f1": [
+        -8.209354815876555,
+        -12.441587301587301,
+        -4.540790576171014
+      ]
+    },
+    "broadcast_minus_gold_only": {
+      "em": [
+        -10.666666666666666,
+        -15.333333333333334,
+        -6.0
+      ],
+      "f1": [
+        -14.119346675868416,
+        -18.477401656314697,
+        -10.066647688060732
+      ]
+    },
+    "norm_sm_minus_norm_fixed6": {
+      "em": [
+        -0.3333333333333333,
+        -1.0,
+        0.0
+      ],
+      "f1": [
+        -0.5555555555555555,
+        -1.4444444444444442,
+        0.0
+      ]
+    }
+  },
+  "strata": [
+    {
+      "condition": "no_rag",
+      "type": "bridge",
+      "gold_count": 0,
+      "n": 253,
+      "EM": 0.05928853754940711,
+      "F1": 0.15716060018345634
+    },
+    {
+      "condition": "no_rag",
+      "type": "comparison",
+      "gold_count": 0,
+      "n": 47,
+      "EM": 0.425531914893617,
+      "F1": 0.4902397838568051
+    },
+    {
+      "condition": "gold_only",
+      "type": "bridge",
+      "gold_count": 2,
+      "n": 253,
+      "EM": 0.5335968379446641,
+      "F1": 0.6997991392045353
+    },
+    {
+      "condition": "gold_only",
+      "type": "comparison",
+      "gold_count": 2,
+      "n": 47,
+      "EM": 0.574468085106383,
+      "F1": 0.6366430260047281
+    },
+    {
+      "condition": "gold_distractors",
+      "type": "bridge",
+      "gold_count": 2,
+      "n": 253,
+      "EM": 0.466403162055336,
+      "F1": 0.5998199648397277
+    },
+    {
+      "condition": "gold_distractors",
+      "type": "comparison",
+      "gold_count": 2,
+      "n": 47,
+      "EM": 0.574468085106383,
+      "F1": 0.6508274231678487
+    },
+    {
+      "condition": "broadcast",
+      "type": "bridge",
+      "gold_count": 0,
+      "n": 4,
+      "EM": 0.0,
+      "F1": 0.125
+    },
+    {
+      "condition": "broadcast",
+      "type": "bridge",
+      "gold_count": 1,
+      "n": 61,
+      "EM": 0.11475409836065574,
+      "F1": 0.23045797553994277
+    },
+    {
+      "condition": "broadcast",
+      "type": "bridge",
+      "gold_count": 2,
+      "n": 188,
+      "EM": 0.5159574468085106,
+      "F1": 0.640779462853931
+    },
+    {
+      "condition": "broadcast",
+      "type": "comparison",
+      "gold_count": 2,
+      "n": 47,
+      "EM": 0.5531914893617021,
+      "F1": 0.6295508274231678
+    },
+    {
+      "condition": "norm_fixed6",
+      "type": "bridge",
+      "gold_count": 0,
+      "n": 4,
+      "EM": 0.0,
+      "F1": 0.125
+    },
+    {
+      "condition": "norm_fixed6",
+      "type": "bridge",
+      "gold_count": 1,
+      "n": 66,
+      "EM": 0.12121212121212122,
+      "F1": 0.23572631072631073
+    },
+    {
+      "condition": "norm_fixed6",
+      "type": "bridge",
+      "gold_count": 2,
+      "n": 183,
+      "EM": 0.5191256830601093,
+      "F1": 0.6464473898900128
+    },
+    {
+      "condition": "norm_fixed6",
+      "type": "comparison",
+      "gold_count": 2,
+      "n": 47,
+      "EM": 0.5531914893617021,
+      "F1": 0.6295508274231678
+    },
+    {
+      "condition": "norm_sm",
+      "type": "bridge",
+      "gold_count": 0,
+      "n": 4,
+      "EM": 0.0,
+      "F1": 0.125
+    },
+    {
+      "condition": "norm_sm",
+      "type": "bridge",
+      "gold_count": 1,
+      "n": 67,
+      "EM": 0.11940298507462686,
+      "F1": 0.2322080075811419
+    },
+    {
+      "condition": "norm_sm",
+      "type": "bridge",
+      "gold_count": 2,
+      "n": 182,
+      "EM": 0.5164835164835165,
+      "F1": 0.6445047931311667
+    },
+    {
+      "condition": "norm_sm",
+      "type": "comparison",
+      "gold_count": 1,
+      "n": 1,
+      "EM": 0.0,
+      "F1": 0.0
+    },
+    {
+      "condition": "norm_sm",
+      "type": "comparison",
+      "gold_count": 2,
+      "n": 46,
+      "EM": 0.5652173913043478,
+      "F1": 0.628743961352657
+    }
+  ],
+  "failure_counts": {
+    "broadcast": {
+      "gold_only_also_wrong": 128,
+      "correct": 130,
+      "gold_only_correct_full_evidence_retrieved": 17,
+      "gold_only_correct_missing_evidence": 25
+    },
+    "norm_fixed6": {
+      "gold_only_also_wrong": 128,
+      "correct": 129,
+      "gold_only_correct_full_evidence_retrieved": 16,
+      "gold_only_correct_missing_evidence": 27
+    },
+    "norm_sm": {
+      "gold_only_also_wrong": 128,
+      "correct": 128,
+      "gold_only_correct_full_evidence_retrieved": 15,
+      "gold_only_correct_missing_evidence": 29
+    }
+  }
+}

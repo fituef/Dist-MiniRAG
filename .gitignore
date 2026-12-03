@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+
+# Generated gRPC stubs & runtime shards
+src/dist_minirag/proto_gen/
+runtime_shards/
+outputs/
+*.index
+
+# LaTeX build artifacts
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+*.pem
+*.key
+prepared/
+frozen_inputs/
+*.npz
+predictions.jsonl
+context_plan.json
+*.zip
+*PRIVATE*
+passages.json
+queries.json

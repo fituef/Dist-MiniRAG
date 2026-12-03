@@ -1,0 +1,29 @@
+Dataset,Stratum,Count,Policy,R@10(%),AS@10(%)
+2WikiMultiHopQA,bridge_comparison,70,Dense Broadcast,52.14,1.43
+2WikiMultiHopQA,bridge_comparison,70,Dense Fixed-5 (w_e=0.35),52.14,1.43
+2WikiMultiHopQA,bridge_comparison,70,Dense Score-mass (Norm a=0.20),52.14,1.43
+2WikiMultiHopQA,bridge_comparison,70,"Graph Fixed-5 (b1=0.02, prune hubs)",53.21,1.43
+2WikiMultiHopQA,comparison,88,Dense Broadcast,99.43,98.86
+2WikiMultiHopQA,comparison,88,Dense Fixed-5 (w_e=0.35),95.45,92.05
+2WikiMultiHopQA,comparison,88,Dense Score-mass (Norm a=0.20),99.43,98.86
+2WikiMultiHopQA,comparison,88,"Graph Fixed-5 (b1=0.02, prune hubs)",96.02,93.18
+2WikiMultiHopQA,compositional,118,Dense Broadcast,72.88,45.76
+2WikiMultiHopQA,compositional,118,Dense Fixed-5 (w_e=0.35),71.61,44.92
+2WikiMultiHopQA,compositional,118,Dense Score-mass (Norm a=0.20),72.46,44.92
+2WikiMultiHopQA,compositional,118,"Graph Fixed-5 (b1=0.02, prune hubs)",71.61,44.92
+2WikiMultiHopQA,inference,24,Dense Broadcast,81.25,62.5
+2WikiMultiHopQA,inference,24,Dense Fixed-5 (w_e=0.35),81.25,62.5
+2WikiMultiHopQA,inference,24,Dense Score-mass (Norm a=0.20),81.25,62.5
+2WikiMultiHopQA,inference,24,"Graph Fixed-5 (b1=0.02, prune hubs)",83.33,66.67
+MuSiQue,2-hop,152,Dense Broadcast,71.71,46.71
+MuSiQue,2-hop,152,Dense Fixed-5 (w_e=0.35),68.42,45.39
+MuSiQue,2-hop,152,Dense Score-mass (Norm a=0.20),69.08,45.39
+MuSiQue,2-hop,152,"Graph Fixed-5 (b1=0.02, prune hubs)",68.75,45.39
+MuSiQue,3-hop,107,Dense Broadcast,59.5,19.63
+MuSiQue,3-hop,107,Dense Fixed-5 (w_e=0.35),57.63,18.69
+MuSiQue,3-hop,107,Dense Score-mass (Norm a=0.20),58.88,19.63
+MuSiQue,3-hop,107,"Graph Fixed-5 (b1=0.02, prune hubs)",58.26,19.63
+MuSiQue,4-hop,41,Dense Broadcast,39.02,0.0
+MuSiQue,4-hop,41,Dense Fixed-5 (w_e=0.35),36.59,0.0
+MuSiQue,4-hop,41,Dense Score-mass (Norm a=0.20),38.41,0.0
+MuSiQue,4-hop,41,"Graph Fixed-5 (b1=0.02, prune hubs)",39.02,0.0

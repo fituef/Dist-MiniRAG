@@ -1,0 +1,12 @@
+{
+  "stage": "Stage2_V42_Diagnostics",
+  "files_sha256": {
+    "stage2_balanced_sharding.csv": "c349d43ad873fa5247f635b71b08bb1812f57b1b38715946e024c9d2e758129c",
+    "stage2_coordinator_ablation.csv": "d28255193819880bc36629c2e55ffa47de6b4dfe3705d82be8e9854b0e42ac82",
+    "stage2_diagnostics_charts.png": "d9c3a133b315a299c0deea2af620ede757102e4fdea79a167a66cf7b3d77c1e9",
+    "stage2_graph_sensitivity.csv": "6d48ebd63642f2b8212925d1d5f0c423e7803cf0d6ffb86fc477ec8ca1085257",
+    "stage2_v42_owner_coverage_m8.csv": "24d0fa08800a509cb754956d0e5164ae56d42b0befdd9bbaa7d1c97401b2e01f",
+    "v42_owner_map_m16.json": "ffce94b017dda5ed48d97df585098a26688c0e4a14f96003af61a22008017d92",
+    "v42_owner_map_m8.json": "4b88f45cf9aac8c184041ca188951d8151373dd4162cee937cc08e2309b266dc"
+  }
+}

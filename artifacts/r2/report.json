@@ -1,0 +1,207 @@
+{
+  "status": "INDEPENDENT_EVALUATION_NOT_ORIGINAL_REPLAY",
+  "backend": "numpy",
+  "hashes": {
+    "passages.json": "d44f78793bdaa155e00eb360252266700c7dce0fd61cddf04e2a38267c1e985d",
+    "queries.json": "cb26651af911cc73852fc9c259698522427fb1f84dfe7d6c86125271d1a9a818",
+    "vectors.npz": "52ef766402caee9d9312c82eaed68ba4f354ef1fb964f992cfda65e45decb385",
+    "directory.json": "56a4d8205d92bd3ab92b0f702a96a907a49a219da166e0031088e6a7bb8a6f30",
+    "owners.json": "5f590e48751c9849ce804daeeac0a1b4a49ce1d496543eb7f0b38a3b57427485",
+    "provenance.json": "6d5abab8a8427c6276b208f239e5fee28d242153a77ece928cfaab7c60d91ce9"
+  },
+  "summary": {
+    "broadcast": {
+      "fanout": 8.0,
+      "est_kib": 44.472275390625,
+      "scanned_vectors": 8819.0,
+      "recall_at_k": 0.885,
+      "all_support_at_k": 0.7833333333333333,
+      "mrr": 0.9284444444444443,
+      "owner_cov_u": 1.0
+    },
+    "unbounded_fixed6": {
+      "fanout": 6.0,
+      "est_kib": 33.28179036458334,
+      "scanned_vectors": 6496.533333333334,
+      "recall_at_k": 0.8733333333333333,
+      "all_support_at_k": 0.76,
+      "mrr": 0.9230370370370372,
+      "owner_cov_u": 0.9816666666666667
+    },
+    "unbounded_sm": {
+      "fanout": 3.5933333333333333,
+      "est_kib": 19.840289713541665,
+      "scanned_vectors": 3899.39,
+      "recall_at_k": 0.7916666666666666,
+      "all_support_at_k": 0.6566666666666666,
+      "mrr": 0.8596243386243386,
+      "owner_cov_u": 0.8866666666666667
+    },
+    "norm_fixed5": {
+      "fanout": 5.0,
+      "est_kib": 27.69892578125,
+      "scanned_vectors": 5367.1,
+      "recall_at_k": 0.8666666666666667,
+      "all_support_at_k": 0.7466666666666667,
+      "mrr": 0.9230370370370372,
+      "owner_cov_u": 0.9766666666666667
+    },
+    "norm_fixed6": {
+      "fanout": 6.0,
+      "est_kib": 33.25975911458333,
+      "scanned_vectors": 6485.55,
+      "recall_at_k": 0.8766666666666667,
+      "all_support_at_k": 0.7666666666666667,
+      "mrr": 0.9230370370370372,
+      "owner_cov_u": 0.9866666666666667
+    },
+    "norm_fixed7": {
+      "fanout": 7.0,
+      "est_kib": 38.89729166666667,
+      "scanned_vectors": 7639.066666666667,
+      "recall_at_k": 0.8833333333333333,
+      "all_support_at_k": 0.78,
+      "mrr": 0.9258148148148149,
+      "owner_cov_u": 0.9966666666666667
+    },
+    "norm_sm": {
+      "fanout": 5.946666666666666,
+      "est_kib": 32.91380859375,
+      "scanned_vectors": 6419.27,
+      "recall_at_k": 0.8733333333333333,
+      "all_support_at_k": 0.76,
+      "mrr": 0.9230370370370372,
+      "owner_cov_u": 0.9833333333333333
+    },
+    "norm_mix": {
+      "fanout": 6.06,
+      "est_kib": 33.586083984375,
+      "scanned_vectors": 6553.683333333333,
+      "recall_at_k": 0.8766666666666667,
+      "all_support_at_k": 0.7666666666666667,
+      "mrr": 0.9230370370370372,
+      "owner_cov_u": 0.9866666666666667
+    }
+  },
+  "contrasts": {
+    "norm_fixed6": {
+      "fanout": [
+        -0.05333333333333334,
+        -0.10333333333333333,
+        -0.0033333333333333335
+      ],
+      "est_kib": [
+        -0.34595052083333333,
+        -0.6397998860677083,
+        -0.07139729817708348
+      ],
+      "scanned_vectors": [
+        -66.28,
+        -124.99083333333333,
+        -8.98558333333343
+      ],
+      "recall_at_k": [
+        -0.3333333333333333,
+        -1.1666666666666667,
+        0.3333333333333333
+      ],
+      "all_support_at_k": [
+        -0.6666666666666666,
+        -2.3333333333333335,
+        0.6666666666666666
+      ],
+      "mrr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "owner_cov_u": [
+        -0.3333333333333333,
+        -1.1666666666666667,
+        0.3333333333333333
+      ]
+    },
+    "norm_fixed7": {
+      "fanout": [
+        -1.0533333333333332,
+        -1.1033333333333333,
+        -1.0033333333333334
+      ],
+      "est_kib": [
+        -5.983483072916667,
+        -6.3094578450520835,
+        -5.67708203125
+      ],
+      "scanned_vectors": [
+        -1219.7966666666666,
+        -1285.3569166666666,
+        -1160.9781666666668
+      ],
+      "recall_at_k": [
+        -1.0,
+        -1.8333333333333333,
+        -0.3333333333333333
+      ],
+      "all_support_at_k": [
+        -2.0,
+        -3.6666666666666665,
+        -0.6666666666666666
+      ],
+      "mrr": [
+        -0.2777777777777778,
+        -0.8402777777777776,
+        0.0
+      ],
+      "owner_cov_u": [
+        -1.3333333333333333,
+        -2.3333333333333335,
+        -0.5
+      ]
+    },
+    "norm_mix": {
+      "fanout": [
+        -0.11333333333333333,
+        -0.17,
+        -0.056666666666666664
+      ],
+      "est_kib": [
+        -0.672275390625,
+        -0.9981724446614584,
+        -0.35895288085937505
+      ],
+      "scanned_vectors": [
+        -134.41333333333333,
+        -201.99858333333333,
+        -71.03383333333338
+      ],
+      "recall_at_k": [
+        -0.3333333333333333,
+        -1.1666666666666667,
+        0.3333333333333333
+      ],
+      "all_support_at_k": [
+        -0.6666666666666666,
+        -2.3333333333333335,
+        0.6666666666666666
+      ],
+      "mrr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "owner_cov_u": [
+        -0.3333333333333333,
+        -1.1666666666666667,
+        0.3333333333333333
+      ]
+    }
+  },
+  "archived_aggregate_checks": {
+    "broadcast": false,
+    "unbounded_fixed6": false,
+    "unbounded_sm": false,
+    "norm_fixed5": false,
+    "norm_sm": false
+  },
+  "notes": "Cached local results; no latency benchmark. Quality fractions 0\u20131; CI quality differences in percentage points. Mixture budget based on archived 6.06."
+}

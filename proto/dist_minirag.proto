@@ -1,0 +1,43 @@
+syntax = "proto3";
+package distminirag;
+
+service StorageWorker {
+  rpc LocalSearch (SearchRequest) returns (SearchResponse);
+  rpc HealthCheck (Empty) returns (WorkerStats);
+}
+
+message Empty {}
+
+message SearchRequest {
+  string query_id = 1;
+  string query_text = 2;
+  repeated float query_vector = 3;
+  repeated string query_entities = 4;
+  int32 top_k = 5;
+  bool use_graph = 6;
+  float bonus_hop1 = 7;
+  float bonus_hop2 = 8;
+  bool prune_hubs = 9;
+}
+
+message ScoredPassage {
+  string chunk_id = 1;
+  float score = 2;
+  string text = 3;
+  int32 worker_id = 4;
+  bool is_replica = 5;
+}
+
+message SearchResponse {
+  int32 worker_id = 1;
+  repeated ScoredPassage passages = 2;
+  float local_search_ms = 3;
+}
+
+message WorkerStats {
+  int32 worker_id = 1;
+  int32 num_primary_passages = 2;
+  int32 num_replicas = 3;
+  int32 num_entities = 4;
+  float index_bytes = 5;
+}

@@ -1,0 +1,21 @@
+Dataset,Policy,Avg_Fanout,U(q)(%),R@10(%),AS@10(%),MRR,Est_KiB_q
+2WikiMultiHopQA,Dense Broadcast,8.0,100.0,76.5,52.33,98.31,54.25
+2WikiMultiHopQA,Hash Fixed-3 (Dense),3.0,40.25,33.75,12.67,58.35,23.24
+2WikiMultiHopQA,"Semantic Fixed-3 (Dense, w_e=0.35)",3.0,89.75,69.08,44.0,91.92,21.58
+2WikiMultiHopQA,Semantic Fixed-3 (Vector-only),3.0,92.75,71.25,45.0,94.92,22.62
+2WikiMultiHopQA,Dense Fixed-5 (w_e=0.35),5.0,97.92,74.83,50.0,97.08,36.01
+2WikiMultiHopQA,Dense Fixed-5 (Vector-only),5.0,98.92,75.67,50.67,98.08,36.96
+2WikiMultiHopQA,Dense Score-mass (Unbounded),5.13,95.67,73.17,48.67,94.83,37.04
+2WikiMultiHopQA,Dense Score-mass (Norm a=0.20),5.85,99.83,76.33,52.0,98.08,42.25
+2WikiMultiHopQA,"Graph Fixed-5 (b1=0.10, unpruned)",5.0,97.92,75.92,51.0,96.96,41.23
+2WikiMultiHopQA,"Graph Fixed-5 (b1=0.02, prune hubs)",5.0,97.92,75.42,50.67,97.9,36.08
+MuSiQue,Dense Broadcast,8.0,100.0,62.89,30.67,78.71,55.98
+MuSiQue,Hash Fixed-3 (Dense),3.0,40.14,31.47,5.67,51.64,22.13
+MuSiQue,"Semantic Fixed-3 (Dense, w_e=0.35)",3.0,81.72,54.97,25.0,71.74,21.18
+MuSiQue,Semantic Fixed-3 (Vector-only),3.0,82.5,55.19,24.67,72.19,21.16
+MuSiQue,Dense Fixed-5 (w_e=0.35),5.0,94.25,60.22,29.67,75.36,35.41
+MuSiQue,Dense Fixed-5 (Vector-only),5.0,95.36,60.67,29.67,75.62,35.44
+MuSiQue,Dense Score-mass (Unbounded),4.36,89.14,57.92,28.0,73.24,30.77
+MuSiQue,Dense Score-mass (Norm a=0.20),5.92,96.67,61.25,30.0,76.09,41.73
+MuSiQue,"Graph Fixed-5 (b1=0.10, unpruned)",5.0,94.25,60.33,28.0,77.14,36.84
+MuSiQue,"Graph Fixed-5 (b1=0.02, prune hubs)",5.0,94.25,60.94,30.0,79.22,35.44

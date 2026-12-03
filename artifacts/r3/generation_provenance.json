@@ -1,0 +1,17 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "device": "cuda",
+  "dtype": "torch.float16",
+  "torch": "2.11.0+cu130",
+  "transformers": "4.51.3",
+  "python": "3.13.16",
+  "gpu": "Tesla T4",
+  "limit": 300,
+  "seed": 2026,
+  "decode": "greedy",
+  "max_new_tokens": 48,
+  "plan_sha256": "ce30af7ba27c146b47810707af65fdf7a7b27ab6ddd78fb2dba76d95e92f828c",
+  "source_sha256": "22b81be42719c75015975d178c1c5b9411b25547d98f91f388d493187d1d4a08",
+  "status": "FULL"
+}

@@ -1,0 +1,13 @@
+{
+  "stage": "Stage3C_Large_M_Shard_Scaling_M8_to_M64",
+  "elapsed_sec": 256.62,
+  "total_passages": 58819,
+  "external_source": "microsoft/ms_marco (v1.1 train)",
+  "test_queries": 300,
+  "files_sha256": {
+    "stage3c_m64_ci.csv": "6248e5b4afbfa0bd2c737925b520757ba7e4e19e2f2187bc41975e30d69c9bfb",
+    "stage3c_partition_diagnostics_m64.csv": "1b770f39020eca1400ec68d345de603669dfbbd9bfbee6da33c2aed7ce402a07",
+    "stage3c_shard_scaling_charts.png": "4df2004acf483d37e5f7731e23f0a5f9b7e34cf5980558dda751e6da5a148ca2",
+    "stage3c_shard_scaling_m64.csv": "bb6804b017583000441f2da856d2b380ed89148df8f82c97f1604d57f22be108"
+  }
+}

@@ -1,0 +1,9 @@
+Dataset,Policy,EM(%),F1(%),Gen_ms,Delta_F1_vs_Broadcast [95% CI]
+2WikiMultiHopQA,Dense Broadcast,34.0,37.14,689.2,0.00 [Ref]
+2WikiMultiHopQA,Dense Fixed-5 (w_e=0.35),35.0,38.54,730.4,"+1.40 [+0.00, +3.80]"
+2WikiMultiHopQA,Dense Score-mass (Norm a=0.20),34.0,37.54,749.9,"+0.40 [+0.00, +1.20]"
+2WikiMultiHopQA,"Graph Fixed-5 (b1=0.02, prune hubs)",35.0,39.04,778.8,"+1.90 [-1.60, +5.50]"
+MuSiQue,Dense Broadcast,14.0,25.48,806.1,0.00 [Ref]
+MuSiQue,Dense Fixed-5 (w_e=0.35),14.0,24.98,809.5,"-0.50 [-3.50, +2.50]"
+MuSiQue,Dense Score-mass (Norm a=0.20),13.0,23.98,808.5,"-1.50 [-4.00, +0.00]"
+MuSiQue,"Graph Fixed-5 (b1=0.02, prune hubs)",11.0,22.9,787.8,"-2.58 [-7.47, +1.87]"

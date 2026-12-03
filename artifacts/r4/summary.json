@@ -1,0 +1,109 @@
+{
+  "summary": [
+    {
+      "condition": "gold_first",
+      "n": 300,
+      "em": 0.48333333333333334,
+      "f1": 0.6078111333111333,
+      "prompt_tokens": 1423.34,
+      "AS": 1.0
+    },
+    {
+      "condition": "gold_middle",
+      "n": 300,
+      "em": 0.43333333333333335,
+      "f1": 0.5535082325082324,
+      "prompt_tokens": 1423.34,
+      "AS": 1.0
+    },
+    {
+      "condition": "gold_last",
+      "n": 300,
+      "em": 0.48333333333333334,
+      "f1": 0.6052198474040579,
+      "prompt_tokens": 1423.34,
+      "AS": 1.0
+    },
+    {
+      "condition": "gold_random_length_matched",
+      "n": 300,
+      "em": 0.5033333333333333,
+      "f1": 0.6556315383962443,
+      "prompt_tokens": 1423.16,
+      "AS": 1.0
+    },
+    {
+      "condition": "dense_fixed6",
+      "n": 300,
+      "em": 0.43,
+      "f1": 0.5464889924889924,
+      "prompt_tokens": 1435.7933333333333,
+      "AS": 0.7666666666666667
+    },
+    {
+      "condition": "graph_unpruned_fixed6",
+      "n": 300,
+      "em": 0.41,
+      "f1": 0.5323461353461354,
+      "prompt_tokens": 1439.2566666666667,
+      "AS": 0.77
+    }
+  ],
+  "paired_pp_pointwise_95ci": {
+    "gold_middle_minus_gold_first": {
+      "em": [
+        -5.0,
+        -9.0,
+        -1.0
+      ],
+      "f1": [
+        -5.43029008029008,
+        -9.136840104340104,
+        -1.5836865449365467
+      ]
+    },
+    "gold_last_minus_gold_first": {
+      "em": [
+        0.0,
+        -3.6666666666666665,
+        3.6666666666666665
+      ],
+      "f1": [
+        -0.2591285907075381,
+        -3.6390939153439157,
+        3.337141250562302
+      ]
+    },
+    "gold_random_length_matched_minus_gold_first": {
+      "em": [
+        2.0,
+        -2.0,
+        6.0
+      ],
+      "f1": [
+        4.782040508511097,
+        1.1339160920778568,
+        8.585257936507935
+      ]
+    },
+    "graph_unpruned_fixed6_minus_dense_fixed6": {
+      "em": [
+        -2.0,
+        -3.6666666666666665,
+        -0.6666666666666666
+      ],
+      "f1": [
+        -1.4142857142857144,
+        -3.2333333333333334,
+        0.21305555555555358
+      ]
+    }
+  },
+  "length_balance": {
+    "mean_signed_tokens": -0.18,
+    "mean_absolute_tokens": 3.3,
+    "max_absolute_tokens": 104,
+    "within_5_percent": 0.9966666666666667
+  },
+  "note": "Random non-gold may still be relevant; matching is approximate; pointwise intervals not multiplicity-adjusted."
+}
